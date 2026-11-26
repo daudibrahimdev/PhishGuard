@@ -1,0 +1,9 @@
+/* PhishGuard Popup Styles (Phase 5 implementation pending) */
+body {
+  width: 340px;
+  margin: 0;
+  padding: 16px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, sans-serif;
+}
